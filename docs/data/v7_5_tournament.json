@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-30T21:05:39+00:00",
-    "generated_at_kst": "2026-12-01 06:05:39 KST",
+    "generated_at_utc": "2026-11-30T21:10:43+00:00",
+    "generated_at_kst": "2026-12-01 06:10:43 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -34,13 +34,13 @@
         "h6_matured": 1209,
         "fast_move_n": 270,
         "fast_move_rate_pct": 22.33,
-        "sleeper_evaluated_n": 800,
+        "sleeper_evaluated_n": 805,
         "sleeper_hit3_n": 224,
-        "sleeper_hit3_pct": 28.0,
+        "sleeper_hit3_pct": 27.83,
         "sleeper_hit5_n": 116,
-        "sleeper_hit5_pct": 14.5,
+        "sleeper_hit5_pct": 14.41,
         "sleeper_hit10_n": 33,
-        "sleeper_hit10_pct": 4.12
+        "sleeper_hit10_pct": 4.1
       }
     },
     "B": {
@@ -60,17 +60,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1060,
+        "episodes": 1061,
         "h6_matured": 1011,
         "fast_move_n": 227,
         "fast_move_rate_pct": 22.45,
-        "sleeper_evaluated_n": 665,
+        "sleeper_evaluated_n": 668,
         "sleeper_hit3_n": 189,
-        "sleeper_hit3_pct": 28.42,
+        "sleeper_hit3_pct": 28.29,
         "sleeper_hit5_n": 95,
-        "sleeper_hit5_pct": 14.29,
+        "sleeper_hit5_pct": 14.22,
         "sleeper_hit10_n": 30,
-        "sleeper_hit10_pct": 4.51
+        "sleeper_hit10_pct": 4.49
       }
     },
     "C": {
@@ -90,17 +90,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1323,
+        "episodes": 1324,
         "h6_matured": 1265,
         "fast_move_n": 243,
         "fast_move_rate_pct": 19.21,
-        "sleeper_evaluated_n": 875,
-        "sleeper_hit3_n": 249,
-        "sleeper_hit3_pct": 28.46,
-        "sleeper_hit5_n": 120,
-        "sleeper_hit5_pct": 13.71,
-        "sleeper_hit10_n": 32,
-        "sleeper_hit10_pct": 3.66
+        "sleeper_evaluated_n": 881,
+        "sleeper_hit3_n": 250,
+        "sleeper_hit3_pct": 28.38,
+        "sleeper_hit5_n": 121,
+        "sleeper_hit5_pct": 13.73,
+        "sleeper_hit10_n": 33,
+        "sleeper_hit10_pct": 3.75
       }
     }
   },
@@ -123,16 +123,70 @@
       "h6_matured": 477,
       "fast_move_n": 79,
       "fast_move_rate_pct": 16.56,
-      "sleeper_evaluated_n": 346,
+      "sleeper_evaluated_n": 349,
       "sleeper_hit3_n": 97,
-      "sleeper_hit3_pct": 28.03,
+      "sleeper_hit3_pct": 27.79,
       "sleeper_hit5_n": 49,
-      "sleeper_hit5_pct": 14.16,
+      "sleeper_hit5_pct": 14.04,
       "sleeper_hit10_n": 14,
-      "sleeper_hit10_pct": 4.05
+      "sleeper_hit10_pct": 4.01
     }
   },
   "signals": [
+    {
+      "strategy": "B",
+      "market": "KRW-SENT",
+      "price": 33.7,
+      "score": 100,
+      "source_label": "EARLY",
+      "ret_5m": 1.813,
+      "ret_15m": 1.506,
+      "ret_30m": 2.121,
+      "ret_60m": 0.597,
+      "value_ratio_5m": 3.607,
+      "value_accel_15m": 2.551,
+      "value_accel_30m": 3.25,
+      "ts": "2026-11-30T21:05:00+00:00",
+      "ts_kst": "2026-12-01 06:05:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": 0.583,
+        "ret_60m": 1.12
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
+    {
+      "strategy": "C",
+      "market": "KRW-TFUEL",
+      "price": 8.81,
+      "score": 75.57,
+      "source_label": "EARLY",
+      "ret_5m": -0.452,
+      "ret_15m": -0.339,
+      "ret_30m": 0.114,
+      "ret_60m": 0.0,
+      "value_ratio_5m": 1.295,
+      "value_accel_15m": 8.145,
+      "value_accel_30m": 3.41,
+      "ts": "2026-11-30T21:05:00+00:00",
+      "ts_kst": "2026-12-01 06:05:00 KST",
+      "rank": 7,
+      "btc": {
+        "ret_15m": 0.583,
+        "ret_60m": 1.12
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "C",
       "market": "KRW-SAHARA",
@@ -1153,7 +1207,14 @@
         "ret_60m": -0.216
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": 0.746,
+        "max_pct": 0.746,
+        "min_pct": -0.746,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -1180,7 +1241,14 @@
         "ret_60m": -0.216
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": 1.148,
+        "max_pct": 1.148,
+        "min_pct": 0.0,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -1207,7 +1275,14 @@
         "ret_60m": -0.216
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": 0.746,
+        "max_pct": 0.746,
+        "min_pct": -0.746,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -1234,7 +1309,14 @@
         "ret_60m": -0.216
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": 0.746,
+        "max_pct": 0.746,
+        "min_pct": -0.746,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -1261,7 +1343,14 @@
         "ret_60m": -0.216
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": 1.148,
+        "max_pct": 1.148,
+        "min_pct": 0.0,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -30611,8 +30700,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -6.953,
+        "max_pct": -0.204,
+        "min_pct": -9.611,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -30659,7 +30755,14 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h24": null,
+      "h24": {
+        "close_pct": -6.369,
+        "max_pct": 5.732,
+        "min_pct": -9.554,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "status": "FAST_MOVE"
     },
     {
@@ -30707,8 +30810,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -0.143,
+        "max_pct": 1.435,
+        "min_pct": -2.009,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -30755,8 +30865,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 0.82,
+        "max_pct": 2.459,
+        "min_pct": -0.615,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -30803,8 +30920,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -0.804,
+        "max_pct": -0.08,
+        "min_pct": -2.412,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -30851,8 +30975,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -7.126,
+        "max_pct": -3.793,
+        "min_pct": -9.54,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "B",
@@ -30899,7 +31030,14 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h24": null,
+      "h24": {
+        "close_pct": -6.369,
+        "max_pct": 5.732,
+        "min_pct": -9.554,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "status": "FAST_MOVE"
     },
     {
@@ -30947,8 +31085,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -0.143,
+        "max_pct": 1.435,
+        "min_pct": -2.009,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "B",
@@ -30995,8 +31140,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 0.82,
+        "max_pct": 2.459,
+        "min_pct": -0.615,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "B",
@@ -31043,8 +31195,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -0.804,
+        "max_pct": -0.08,
+        "min_pct": -2.412,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -31091,8 +31250,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -6.953,
+        "max_pct": -0.204,
+        "min_pct": -9.611,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -31139,7 +31305,14 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h24": null,
+      "h24": {
+        "close_pct": -6.369,
+        "max_pct": 5.732,
+        "min_pct": -9.554,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "status": "FAST_MOVE"
     },
     {
@@ -31187,8 +31360,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -0.143,
+        "max_pct": 1.435,
+        "min_pct": -2.009,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -31235,8 +31415,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 0.82,
+        "max_pct": 2.459,
+        "min_pct": -0.615,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -31283,8 +31470,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 1.142,
+        "max_pct": 16.895,
+        "min_pct": -1.142,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": true
+      },
+      "status": "PHOENIX_10"
     },
     {
       "strategy": "C",
@@ -31331,8 +31525,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -0.943,
+        "max_pct": 0.629,
+        "min_pct": -1.73,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -31379,8 +31580,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -7.126,
+        "max_pct": -3.793,
+        "min_pct": -9.54,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -47821,116 +48029,6 @@
         "close_pct": -3.458,
         "max_pct": 2.882,
         "min_pct": -4.323,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "C",
-      "market": "KRW-DKA",
-      "price": 3.47,
-      "score": 89.26,
-      "source_label": "EARLY",
-      "ret_5m": -0.287,
-      "ret_15m": -0.287,
-      "ret_30m": -0.857,
-      "ret_60m": 0.0,
-      "value_ratio_5m": 15.102,
-      "value_accel_15m": 3.119,
-      "value_accel_30m": 2.264,
-      "ts": "2026-11-29T10:05:00+00:00",
-      "ts_kst": "2026-11-29 19:05:00 KST",
-      "rank": 2,
-      "btc": {
-        "ret_15m": -0.009,
-        "ret_60m": -0.367
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": -0.288,
-        "max_pct": 0.865,
-        "min_pct": -0.576,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 0.288,
-        "max_pct": 0.865,
-        "min_pct": -0.576,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": 1.153,
-        "max_pct": 2.594,
-        "min_pct": -0.576,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -3.458,
-        "max_pct": 2.882,
-        "min_pct": -4.323,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "C",
-      "market": "KRW-BTT",
-      "price": 0.000412,
-      "score": 76.43,
-      "source_label": "EARLY",
-      "ret_5m": 0.0,
-      "ret_15m": -0.483,
-      "ret_30m": -0.483,
-      "ret_60m": 0.488,
-      "value_ratio_5m": 1.275,
-      "value_accel_15m": 53.87,
-      "value_accel_30m": 6.638,
-      "ts": "2026-11-29T10:05:00+00:00",
-      "ts_kst": "2026-11-29 19:05:00 KST",
-      "rank": 4,
-      "btc": {
-        "ret_15m": -0.009,
-        "ret_60m": -0.367
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": 0.0,
-        "max_pct": 0.0,
-        "min_pct": -0.971,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": -0.728,
-        "max_pct": 0.485,
-        "min_pct": -0.971,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": 0.485,
-        "max_pct": 0.485,
-        "min_pct": -0.971,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": 0.0,
-        "max_pct": 0.728,
-        "min_pct": -1.214,
         "hit_3": false,
         "hit_5": false,
         "hit_10": false
