@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-02T17:35:44+00:00",
-    "generated_at_kst": "2026-12-03 02:35:44 KST",
+    "generated_at_utc": "2026-12-02T17:40:42+00:00",
+    "generated_at_kst": "2026-12-03 02:40:42 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -30,17 +30,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1320,
-        "h6_matured": 1284,
+        "episodes": 1318,
+        "h6_matured": 1283,
         "fast_move_n": 278,
-        "fast_move_rate_pct": 21.65,
-        "sleeper_evaluated_n": 833,
+        "fast_move_rate_pct": 21.67,
+        "sleeper_evaluated_n": 832,
         "sleeper_hit3_n": 251,
-        "sleeper_hit3_pct": 30.13,
+        "sleeper_hit3_pct": 30.17,
         "sleeper_hit5_n": 137,
-        "sleeper_hit5_pct": 16.45,
+        "sleeper_hit5_pct": 16.47,
         "sleeper_hit10_n": 45,
-        "sleeper_hit10_pct": 5.4
+        "sleeper_hit10_pct": 5.41
       }
     },
     "B": {
@@ -60,17 +60,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1064,
+        "episodes": 1063,
         "h6_matured": 1037,
-        "fast_move_n": 223,
-        "fast_move_rate_pct": 21.5,
-        "sleeper_evaluated_n": 680,
+        "fast_move_n": 224,
+        "fast_move_rate_pct": 21.6,
+        "sleeper_evaluated_n": 679,
         "sleeper_hit3_n": 204,
-        "sleeper_hit3_pct": 30.0,
+        "sleeper_hit3_pct": 30.04,
         "sleeper_hit5_n": 119,
-        "sleeper_hit5_pct": 17.5,
+        "sleeper_hit5_pct": 17.53,
         "sleeper_hit10_n": 42,
-        "sleeper_hit10_pct": 6.18
+        "sleeper_hit10_pct": 6.19
       }
     },
     "C": {
@@ -90,17 +90,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1367,
-        "h6_matured": 1327,
+        "episodes": 1366,
+        "h6_matured": 1328,
         "fast_move_n": 244,
-        "fast_move_rate_pct": 18.39,
-        "sleeper_evaluated_n": 888,
+        "fast_move_rate_pct": 18.37,
+        "sleeper_evaluated_n": 887,
         "sleeper_hit3_n": 279,
-        "sleeper_hit3_pct": 31.42,
+        "sleeper_hit3_pct": 31.45,
         "sleeper_hit5_n": 149,
-        "sleeper_hit5_pct": 16.78,
+        "sleeper_hit5_pct": 16.8,
         "sleeper_hit10_n": 51,
-        "sleeper_hit10_pct": 5.74
+        "sleeper_hit10_pct": 5.75
       }
     }
   },
@@ -119,17 +119,17 @@
       "sleeper_hit10_pct": null
     },
     "official_forward": {
-      "episodes": 523,
-      "h6_matured": 511,
+      "episodes": 522,
+      "h6_matured": 510,
       "fast_move_n": 88,
-      "fast_move_rate_pct": 17.22,
-      "sleeper_evaluated_n": 343,
+      "fast_move_rate_pct": 17.25,
+      "sleeper_evaluated_n": 342,
       "sleeper_hit3_n": 103,
-      "sleeper_hit3_pct": 30.03,
+      "sleeper_hit3_pct": 30.12,
       "sleeper_hit5_n": 59,
-      "sleeper_hit5_pct": 17.2,
+      "sleeper_hit5_pct": 17.25,
       "sleeper_hit10_n": 22,
-      "sleeper_hit10_pct": 6.41
+      "sleeper_hit10_pct": 6.43
     }
   },
   "signals": [
@@ -3837,9 +3837,16 @@
         "hit_5": true,
         "hit_10": true
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 0.971,
+        "max_pct": 22.33,
+        "min_pct": -0.971,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": true
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "B",
@@ -3878,9 +3885,16 @@
         "hit_5": true,
         "hit_10": true
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 0.971,
+        "max_pct": 22.33,
+        "min_pct": -0.971,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": true
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "C",
@@ -3919,9 +3933,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": -0.145,
+        "max_pct": 0.725,
+        "min_pct": -0.58,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "C",
@@ -3960,9 +3981,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 1.163,
+        "max_pct": 1.163,
+        "min_pct": -0.291,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "A",
