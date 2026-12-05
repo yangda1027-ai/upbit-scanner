@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-05T08:05:34+00:00",
-    "generated_at_kst": "2026-12-05 17:05:34 KST",
+    "generated_at_utc": "2026-12-05T08:10:40+00:00",
+    "generated_at_kst": "2026-12-05 17:10:40 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -30,15 +30,15 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1136,
-        "h6_matured": 1107,
+        "episodes": 1135,
+        "h6_matured": 1106,
         "fast_move_n": 264,
-        "fast_move_rate_pct": 23.85,
-        "sleeper_evaluated_n": 722,
-        "sleeper_hit3_n": 184,
-        "sleeper_hit3_pct": 25.48,
+        "fast_move_rate_pct": 23.87,
+        "sleeper_evaluated_n": 721,
+        "sleeper_hit3_n": 183,
+        "sleeper_hit3_pct": 25.38,
         "sleeper_hit5_n": 102,
-        "sleeper_hit5_pct": 14.13,
+        "sleeper_hit5_pct": 14.15,
         "sleeper_hit10_n": 30,
         "sleeper_hit10_pct": 4.16
       }
@@ -61,9 +61,9 @@
       },
       "official_forward": {
         "episodes": 929,
-        "h6_matured": 906,
-        "fast_move_n": 218,
-        "fast_move_rate_pct": 24.06,
+        "h6_matured": 907,
+        "fast_move_n": 219,
+        "fast_move_rate_pct": 24.15,
         "sleeper_evaluated_n": 580,
         "sleeper_hit3_n": 146,
         "sleeper_hit3_pct": 25.17,
@@ -90,15 +90,15 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1179,
-        "h6_matured": 1156,
+        "episodes": 1180,
+        "h6_matured": 1157,
         "fast_move_n": 242,
-        "fast_move_rate_pct": 20.93,
-        "sleeper_evaluated_n": 784,
+        "fast_move_rate_pct": 20.92,
+        "sleeper_evaluated_n": 785,
         "sleeper_hit3_n": 220,
-        "sleeper_hit3_pct": 28.06,
+        "sleeper_hit3_pct": 28.03,
         "sleeper_hit5_n": 122,
-        "sleeper_hit5_pct": 15.56,
+        "sleeper_hit5_pct": 15.54,
         "sleeper_hit10_n": 35,
         "sleeper_hit10_pct": 4.46
       }
@@ -133,6 +133,60 @@
     }
   },
   "signals": [
+    {
+      "strategy": "A",
+      "market": "KRW-ENA",
+      "price": 121.0,
+      "score": 90.66,
+      "source_label": "EARLY",
+      "ret_5m": 0.0,
+      "ret_15m": 0.0,
+      "ret_30m": -1.626,
+      "ret_60m": -0.82,
+      "value_ratio_5m": 8.995,
+      "value_accel_15m": 3.308,
+      "value_accel_30m": 2.266,
+      "ts": "2026-12-05T08:05:00+00:00",
+      "ts_kst": "2026-12-05 17:05:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": -0.117,
+        "ret_60m": -0.554
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
+    {
+      "strategy": "C",
+      "market": "KRW-ENA",
+      "price": 121.0,
+      "score": 90.66,
+      "source_label": "EARLY",
+      "ret_5m": 0.0,
+      "ret_15m": 0.0,
+      "ret_30m": -1.626,
+      "ret_60m": -0.82,
+      "value_ratio_5m": 8.995,
+      "value_accel_15m": 3.308,
+      "value_accel_30m": 2.266,
+      "ts": "2026-12-05T08:05:00+00:00",
+      "ts_kst": "2026-12-05 17:05:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": -0.117,
+        "ret_60m": -0.554
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "B",
       "market": "KRW-PUMP",
@@ -1768,7 +1822,14 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h3": null,
+      "h3": {
+        "close_pct": 1.123,
+        "max_pct": 2.021,
+        "min_pct": -0.225,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h6": null,
       "h24": null,
       "status": "TRACKING"
@@ -2548,9 +2609,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 0.039,
+        "max_pct": 0.329,
+        "min_pct": -0.271,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "B",
@@ -2589,9 +2657,16 @@
         "hit_5": true,
         "hit_10": true
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 19.214,
+        "max_pct": 33.188,
+        "min_pct": -2.183,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": true
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "C",
@@ -2630,9 +2705,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 0.039,
+        "max_pct": 0.329,
+        "min_pct": -0.271,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "C",
@@ -22530,8 +22612,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -16.508,
+        "max_pct": 0.0,
+        "min_pct": -20.317,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -22578,8 +22667,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -13.295,
+        "max_pct": 1.445,
+        "min_pct": -21.676,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -50465,116 +50561,6 @@
         "hit_10": false
       },
       "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "C",
-      "market": "KRW-ERA",
-      "price": 78.5,
-      "score": 91.34,
-      "source_label": "EARLY",
-      "ret_5m": 0.384,
-      "ret_15m": -1.009,
-      "ret_30m": -0.884,
-      "ret_60m": -1.629,
-      "value_ratio_5m": 4.605,
-      "value_accel_15m": 9.145,
-      "value_accel_30m": 3.131,
-      "ts": "2026-12-03T05:30:00+00:00",
-      "ts_kst": "2026-12-03 14:30:00 KST",
-      "rank": 1,
-      "btc": {
-        "ret_15m": -0.293,
-        "ret_60m": -1.186
-      },
-      "abc_all": true,
-      "h1": {
-        "close_pct": -0.51,
-        "max_pct": 0.764,
-        "min_pct": -1.911,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": -2.93,
-        "max_pct": 0.764,
-        "min_pct": -2.93,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": -5.478,
-        "max_pct": 0.764,
-        "min_pct": -7.134,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -10.573,
-        "max_pct": -2.548,
-        "min_pct": -11.21,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "C",
-      "market": "KRW-2Z",
-      "price": 20.8,
-      "score": 86.58,
-      "source_label": "EARLY",
-      "ret_5m": -0.952,
-      "ret_15m": -1.422,
-      "ret_30m": -2.347,
-      "ret_60m": -2.347,
-      "value_ratio_5m": 3.689,
-      "value_accel_15m": 6.941,
-      "value_accel_30m": 3.637,
-      "ts": "2026-12-03T05:30:00+00:00",
-      "ts_kst": "2026-12-03 14:30:00 KST",
-      "rank": 5,
-      "btc": {
-        "ret_15m": -0.293,
-        "ret_60m": -1.186
-      },
-      "abc_all": true,
-      "h1": {
-        "close_pct": 1.442,
-        "max_pct": 1.442,
-        "min_pct": -0.962,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 0.0,
-        "max_pct": 1.442,
-        "min_pct": -1.442,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": -2.885,
-        "max_pct": 1.442,
-        "min_pct": -4.327,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -3.846,
-        "max_pct": 4.808,
-        "min_pct": -4.808,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "PHOENIX_3"
     }
   ]
 }
