@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-05T21:25:34+00:00",
-    "generated_at_kst": "2026-12-06 06:25:34 KST",
+    "generated_at_utc": "2026-12-05T21:30:46+00:00",
+    "generated_at_kst": "2026-12-06 06:30:46 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -30,15 +30,15 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1135,
-        "h6_matured": 1072,
-        "fast_move_n": 266,
-        "fast_move_rate_pct": 24.81,
-        "sleeper_evaluated_n": 722,
+        "episodes": 1137,
+        "h6_matured": 1073,
+        "fast_move_n": 267,
+        "fast_move_rate_pct": 24.88,
+        "sleeper_evaluated_n": 723,
         "sleeper_hit3_n": 134,
-        "sleeper_hit3_pct": 18.56,
+        "sleeper_hit3_pct": 18.53,
         "sleeper_hit5_n": 77,
-        "sleeper_hit5_pct": 10.66,
+        "sleeper_hit5_pct": 10.65,
         "sleeper_hit10_n": 25,
         "sleeper_hit10_pct": 3.46
       }
@@ -91,9 +91,9 @@
       },
       "official_forward": {
         "episodes": 1149,
-        "h6_matured": 1105,
-        "fast_move_n": 245,
-        "fast_move_rate_pct": 22.17,
+        "h6_matured": 1106,
+        "fast_move_n": 246,
+        "fast_move_rate_pct": 22.24,
         "sleeper_evaluated_n": 774,
         "sleeper_hit3_n": 158,
         "sleeper_hit3_pct": 20.41,
@@ -133,6 +133,60 @@
     }
   },
   "signals": [
+    {
+      "strategy": "A",
+      "market": "KRW-AXIS",
+      "price": 71.7,
+      "score": 97.39,
+      "source_label": "EARLY",
+      "ret_5m": 0.702,
+      "ret_15m": 1.847,
+      "ret_30m": 2.575,
+      "ret_60m": 2.722,
+      "value_ratio_5m": 3.443,
+      "value_accel_15m": 6.285,
+      "value_accel_30m": 2.396,
+      "ts": "2026-12-05T21:25:00+00:00",
+      "ts_kst": "2026-12-06 06:25:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": 0.398,
+        "ret_60m": 0.715
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
+    {
+      "strategy": "A",
+      "market": "KRW-PENGU",
+      "price": 4.71,
+      "score": 92.24,
+      "source_label": "EARLY",
+      "ret_5m": 0.641,
+      "ret_15m": 1.073,
+      "ret_30m": 1.728,
+      "ret_60m": 3.516,
+      "value_ratio_5m": 33.357,
+      "value_accel_15m": 14.637,
+      "value_accel_30m": 2.039,
+      "ts": "2026-12-05T21:25:00+00:00",
+      "ts_kst": "2026-12-06 06:25:00 KST",
+      "rank": 2,
+      "btc": {
+        "ret_15m": 0.398,
+        "ret_60m": 0.715
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "A",
       "market": "KRW-O",
@@ -2444,7 +2498,14 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h3": null,
+      "h3": {
+        "close_pct": 1.154,
+        "max_pct": 1.154,
+        "min_pct": -1.538,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h6": null,
       "h24": null,
       "status": "TRACKING"
@@ -5315,9 +5376,16 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 7.62,
+        "max_pct": 7.62,
+        "min_pct": -0.586,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "C",
@@ -5356,9 +5424,16 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 7.62,
+        "max_pct": 7.62,
+        "min_pct": -0.586,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "A",
@@ -20573,8 +20648,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -17.303,
+        "max_pct": -9.888,
+        "min_pct": -22.697,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "B",
@@ -49762,116 +49844,6 @@
     },
     {
       "strategy": "B",
-      "market": "KRW-ATH",
-      "price": 4.64,
-      "score": 87.14,
-      "source_label": "EARLY",
-      "ret_5m": -0.855,
-      "ret_15m": -1.277,
-      "ret_30m": 0.0,
-      "ret_60m": 0.433,
-      "value_ratio_5m": 11.48,
-      "value_accel_15m": 7.391,
-      "value_accel_30m": 8.505,
-      "ts": "2026-12-03T22:55:00+00:00",
-      "ts_kst": "2026-12-04 07:55:00 KST",
-      "rank": 2,
-      "btc": {
-        "ret_15m": -0.365,
-        "ret_60m": -0.038
-      },
-      "abc_all": true,
-      "h1": {
-        "close_pct": -1.078,
-        "max_pct": -0.647,
-        "min_pct": -2.586,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": -1.724,
-        "max_pct": -0.647,
-        "min_pct": -2.586,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": -3.448,
-        "max_pct": -0.647,
-        "min_pct": -4.741,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -19.181,
-        "max_pct": -0.431,
-        "min_pct": -21.552,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "B",
-      "market": "KRW-IOTA",
-      "price": 42.1,
-      "score": 87.06,
-      "source_label": "EARLY",
-      "ret_5m": -0.941,
-      "ret_15m": -1.174,
-      "ret_30m": -1.174,
-      "ret_60m": -1.174,
-      "value_ratio_5m": 6.611,
-      "value_accel_15m": 2.821,
-      "value_accel_30m": 4.276,
-      "ts": "2026-12-03T22:55:00+00:00",
-      "ts_kst": "2026-12-04 07:55:00 KST",
-      "rank": 3,
-      "btc": {
-        "ret_15m": -0.365,
-        "ret_60m": -0.038
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": -1.188,
-        "max_pct": 0.0,
-        "min_pct": -1.9,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": -0.95,
-        "max_pct": 2.138,
-        "min_pct": -1.9,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": -1.663,
-        "max_pct": 2.138,
-        "min_pct": -2.375,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -16.152,
-        "max_pct": -1.188,
-        "min_pct": -17.577,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "C",
       "market": "KRW-ATH",
       "price": 4.64,
       "score": 87.14,
