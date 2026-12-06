@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-06T05:30:44+00:00",
-    "generated_at_kst": "2026-12-06 14:30:44 KST",
+    "generated_at_utc": "2026-12-06T05:35:32+00:00",
+    "generated_at_kst": "2026-12-06 14:35:32 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -30,17 +30,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1094,
-        "h6_matured": 1043,
-        "fast_move_n": 264,
-        "fast_move_rate_pct": 25.31,
-        "sleeper_evaluated_n": 695,
-        "sleeper_hit3_n": 113,
-        "sleeper_hit3_pct": 16.26,
-        "sleeper_hit5_n": 67,
-        "sleeper_hit5_pct": 9.64,
+        "episodes": 1089,
+        "h6_matured": 1038,
+        "fast_move_n": 263,
+        "fast_move_rate_pct": 25.34,
+        "sleeper_evaluated_n": 692,
+        "sleeper_hit3_n": 110,
+        "sleeper_hit3_pct": 15.9,
+        "sleeper_hit5_n": 66,
+        "sleeper_hit5_pct": 9.54,
         "sleeper_hit10_n": 25,
-        "sleeper_hit10_pct": 3.6
+        "sleeper_hit10_pct": 3.61
       }
     },
     "B": {
@@ -60,17 +60,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 879,
-        "h6_matured": 843,
-        "fast_move_n": 220,
-        "fast_move_rate_pct": 26.1,
-        "sleeper_evaluated_n": 558,
-        "sleeper_hit3_n": 88,
-        "sleeper_hit3_pct": 15.77,
+        "episodes": 876,
+        "h6_matured": 840,
+        "fast_move_n": 219,
+        "fast_move_rate_pct": 26.07,
+        "sleeper_evaluated_n": 556,
+        "sleeper_hit3_n": 87,
+        "sleeper_hit3_pct": 15.65,
         "sleeper_hit5_n": 56,
-        "sleeper_hit5_pct": 10.04,
+        "sleeper_hit5_pct": 10.07,
         "sleeper_hit10_n": 25,
-        "sleeper_hit10_pct": 4.48
+        "sleeper_hit10_pct": 4.5
       }
     },
     "C": {
@@ -90,17 +90,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1109,
-        "h6_matured": 1070,
-        "fast_move_n": 250,
-        "fast_move_rate_pct": 23.36,
-        "sleeper_evaluated_n": 756,
-        "sleeper_hit3_n": 135,
-        "sleeper_hit3_pct": 17.86,
-        "sleeper_hit5_n": 81,
-        "sleeper_hit5_pct": 10.71,
-        "sleeper_hit10_n": 27,
-        "sleeper_hit10_pct": 3.57
+        "episodes": 1100,
+        "h6_matured": 1062,
+        "fast_move_n": 249,
+        "fast_move_rate_pct": 23.45,
+        "sleeper_evaluated_n": 749,
+        "sleeper_hit3_n": 130,
+        "sleeper_hit3_pct": 17.36,
+        "sleeper_hit5_n": 79,
+        "sleeper_hit5_pct": 10.55,
+        "sleeper_hit10_n": 26,
+        "sleeper_hit10_pct": 3.47
       }
     }
   },
@@ -119,17 +119,17 @@
       "sleeper_hit10_pct": null
     },
     "official_forward": {
-      "episodes": 397,
-      "h6_matured": 388,
-      "fast_move_n": 85,
-      "fast_move_rate_pct": 21.91,
-      "sleeper_evaluated_n": 279,
+      "episodes": 395,
+      "h6_matured": 386,
+      "fast_move_n": 84,
+      "fast_move_rate_pct": 21.76,
+      "sleeper_evaluated_n": 278,
       "sleeper_hit3_n": 50,
-      "sleeper_hit3_pct": 17.92,
+      "sleeper_hit3_pct": 17.99,
       "sleeper_hit5_n": 28,
-      "sleeper_hit5_pct": 10.04,
+      "sleeper_hit5_pct": 10.07,
       "sleeper_hit10_n": 9,
-      "sleeper_hit10_pct": 3.23
+      "sleeper_hit10_pct": 3.24
     }
   },
   "signals": [
@@ -451,7 +451,14 @@
         "ret_60m": -0.125
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": -0.741,
+        "max_pct": 0.0,
+        "min_pct": -1.481,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -4868,9 +4875,16 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 7.273,
+        "max_pct": 9.091,
+        "min_pct": 0.0,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "A",
@@ -24213,8 +24227,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 0.093,
+        "max_pct": 1.862,
+        "min_pct": -8.659,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
