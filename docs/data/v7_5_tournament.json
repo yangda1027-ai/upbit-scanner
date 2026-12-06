@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-06T06:45:38+00:00",
-    "generated_at_kst": "2026-12-06 15:45:38 KST",
+    "generated_at_utc": "2026-12-06T06:50:37+00:00",
+    "generated_at_kst": "2026-12-06 15:50:37 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -90,10 +90,10 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1105,
+        "episodes": 1104,
         "h6_matured": 1065,
-        "fast_move_n": 251,
-        "fast_move_rate_pct": 23.57,
+        "fast_move_n": 250,
+        "fast_move_rate_pct": 23.47,
         "sleeper_evaluated_n": 748,
         "sleeper_hit3_n": 129,
         "sleeper_hit3_pct": 17.25,
@@ -133,6 +133,33 @@
     }
   },
   "signals": [
+    {
+      "strategy": "A",
+      "market": "KRW-VET",
+      "price": 5.36,
+      "score": 92.9,
+      "source_label": "EARLY",
+      "ret_5m": 0.187,
+      "ret_15m": 0.187,
+      "ret_30m": 0.942,
+      "ret_60m": 1.132,
+      "value_ratio_5m": 127.398,
+      "value_accel_15m": 22.89,
+      "value_accel_30m": 2.639,
+      "ts": "2026-12-06T06:45:00+00:00",
+      "ts_kst": "2026-12-06 15:45:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": -0.468,
+        "ret_60m": -0.399
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "A",
       "market": "KRW-XPL",
@@ -640,7 +667,14 @@
         "ret_60m": -0.512
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": -1.854,
+        "max_pct": 0.0,
+        "min_pct": -2.853,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -667,7 +701,14 @@
         "ret_60m": -0.512
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": -1.854,
+        "max_pct": 0.0,
+        "min_pct": -2.853,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -4034,9 +4075,16 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": -2.75,
+        "max_pct": 5.644,
+        "min_pct": -5.789,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "C",
@@ -4075,9 +4123,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": -2.083,
+        "max_pct": 2.818,
+        "min_pct": -2.083,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "B",
@@ -50123,61 +50178,6 @@
         "close_pct": -9.208,
         "max_pct": -1.635,
         "min_pct": -18.417,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "A",
-      "market": "KRW-AVAX",
-      "price": 8235.0,
-      "score": 89.29,
-      "source_label": "EARLY",
-      "ret_5m": -0.363,
-      "ret_15m": -0.903,
-      "ret_30m": -0.903,
-      "ret_60m": -1.2,
-      "value_ratio_5m": 7.187,
-      "value_accel_15m": 5.537,
-      "value_accel_30m": 3.256,
-      "ts": "2026-12-04T07:50:00+00:00",
-      "ts_kst": "2026-12-04 16:50:00 KST",
-      "rank": 2,
-      "btc": {
-        "ret_15m": -1.312,
-        "ret_60m": -1.534
-      },
-      "abc_all": true,
-      "h1": {
-        "close_pct": -0.425,
-        "max_pct": 1.093,
-        "min_pct": -0.789,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 0.486,
-        "max_pct": 1.639,
-        "min_pct": -0.789,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": 1.761,
-        "max_pct": 2.247,
-        "min_pct": -0.789,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -8.257,
-        "max_pct": 0.304,
-        "min_pct": -14.754,
         "hit_3": false,
         "hit_5": false,
         "hit_10": false
