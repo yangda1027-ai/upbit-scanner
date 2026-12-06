@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-06T10:40:40+00:00",
-    "generated_at_kst": "2026-12-06 19:40:40 KST",
+    "generated_at_utc": "2026-12-06T10:45:40+00:00",
+    "generated_at_kst": "2026-12-06 19:45:40 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -9,7 +9,7 @@
     "note": "Official Forward는 forward_start 이후 신호만 포함.",
     "h24_note": "h24는 V7.3 evaluator가 기록한 기존 정의를 그대로 사용.",
     "leader_rule": "공식 sleeper_evaluated_n >= 30인 전략만 +5% 적중률로 임시 리더 선정",
-    "leader": "C",
+    "leader": "B",
     "abc_note": "ABC는 A/B/C 세 조건을 모두 만족한 별도 관찰 집계이며 A/B/C 전략 자체는 변경하지 않음."
   },
   "strategies": {
@@ -30,17 +30,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1101,
+        "episodes": 1102,
         "h6_matured": 1051,
         "fast_move_n": 272,
         "fast_move_rate_pct": 25.88,
-        "sleeper_evaluated_n": 697,
-        "sleeper_hit3_n": 114,
-        "sleeper_hit3_pct": 16.36,
-        "sleeper_hit5_n": 69,
-        "sleeper_hit5_pct": 9.9,
+        "sleeper_evaluated_n": 700,
+        "sleeper_hit3_n": 117,
+        "sleeper_hit3_pct": 16.71,
+        "sleeper_hit5_n": 72,
+        "sleeper_hit5_pct": 10.29,
         "sleeper_hit10_n": 25,
-        "sleeper_hit10_pct": 3.59
+        "sleeper_hit10_pct": 3.57
       }
     },
     "B": {
@@ -60,17 +60,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 883,
+        "episodes": 884,
         "h6_matured": 850,
         "fast_move_n": 225,
         "fast_move_rate_pct": 26.47,
-        "sleeper_evaluated_n": 558,
-        "sleeper_hit3_n": 88,
-        "sleeper_hit3_pct": 15.77,
-        "sleeper_hit5_n": 57,
-        "sleeper_hit5_pct": 10.22,
-        "sleeper_hit10_n": 23,
-        "sleeper_hit10_pct": 4.12
+        "sleeper_evaluated_n": 562,
+        "sleeper_hit3_n": 92,
+        "sleeper_hit3_pct": 16.37,
+        "sleeper_hit5_n": 61,
+        "sleeper_hit5_pct": 10.85,
+        "sleeper_hit10_n": 24,
+        "sleeper_hit10_pct": 4.27
       }
     },
     "C": {
@@ -94,11 +94,11 @@
         "h6_matured": 1072,
         "fast_move_n": 254,
         "fast_move_rate_pct": 23.69,
-        "sleeper_evaluated_n": 766,
+        "sleeper_evaluated_n": 767,
         "sleeper_hit3_n": 138,
-        "sleeper_hit3_pct": 18.02,
+        "sleeper_hit3_pct": 17.99,
         "sleeper_hit5_n": 83,
-        "sleeper_hit5_pct": 10.84,
+        "sleeper_hit5_pct": 10.82,
         "sleeper_hit10_n": 26,
         "sleeper_hit10_pct": 3.39
       }
@@ -133,6 +133,60 @@
     }
   },
   "signals": [
+    {
+      "strategy": "A",
+      "market": "KRW-VVV",
+      "price": 32570.0,
+      "score": 94.19,
+      "source_label": "EARLY",
+      "ret_5m": 0.154,
+      "ret_15m": 0.961,
+      "ret_30m": 1.718,
+      "ret_60m": 1.622,
+      "value_ratio_5m": 12.956,
+      "value_accel_15m": 7.987,
+      "value_accel_30m": 9.827,
+      "ts": "2026-12-06T10:40:00+00:00",
+      "ts_kst": "2026-12-06 19:40:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": -0.197,
+        "ret_60m": 1.158
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
+    {
+      "strategy": "B",
+      "market": "KRW-VVV",
+      "price": 32570.0,
+      "score": 94.19,
+      "source_label": "EARLY",
+      "ret_5m": 0.154,
+      "ret_15m": 0.961,
+      "ret_30m": 1.718,
+      "ret_60m": 1.622,
+      "value_ratio_5m": 12.956,
+      "value_accel_15m": 7.987,
+      "value_accel_30m": 9.827,
+      "ts": "2026-12-06T10:40:00+00:00",
+      "ts_kst": "2026-12-06 19:40:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": -0.197,
+        "ret_60m": 1.158
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "A",
       "market": "KRW-RAY",
@@ -802,7 +856,14 @@
         "ret_60m": 0.668
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": 2.586,
+        "max_pct": 2.586,
+        "min_pct": 0.862,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -829,7 +890,14 @@
         "ret_60m": 0.668
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": 2.586,
+        "max_pct": 2.586,
+        "min_pct": 0.862,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -856,7 +924,14 @@
         "ret_60m": 0.668
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": 2.586,
+        "max_pct": 2.586,
+        "min_pct": 0.862,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -883,7 +958,14 @@
         "ret_60m": 0.668
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": 0.813,
+        "max_pct": 2.439,
+        "min_pct": 0.0,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -23994,7 +24076,14 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h24": null,
+      "h24": {
+        "close_pct": 4.929,
+        "max_pct": 8.86,
+        "min_pct": -0.999,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
       "status": "FAST_MOVE"
     },
     {
@@ -24042,8 +24131,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 4.179,
+        "max_pct": 8.657,
+        "min_pct": -8.806,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "A",
@@ -24090,8 +24186,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 8.392,
+        "max_pct": 9.091,
+        "min_pct": -3.497,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "A",
@@ -24138,8 +24241,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 7.005,
+        "max_pct": 7.488,
+        "min_pct": -6.522,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "B",
@@ -24186,8 +24296,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 4.179,
+        "max_pct": 8.657,
+        "min_pct": -8.806,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "B",
@@ -24234,8 +24351,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 8.392,
+        "max_pct": 9.091,
+        "min_pct": -3.497,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "B",
@@ -24282,8 +24406,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 7.005,
+        "max_pct": 7.488,
+        "min_pct": -6.522,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "B",
@@ -24330,8 +24461,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 9.921,
+        "max_pct": 10.317,
+        "min_pct": -7.143,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": true
+      },
+      "status": "PHOENIX_10"
     },
     {
       "strategy": "B",
@@ -24378,7 +24516,14 @@
         "hit_5": true,
         "hit_10": false
       },
-      "h24": null,
+      "h24": {
+        "close_pct": 9.143,
+        "max_pct": 14.286,
+        "min_pct": 6.286,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": true
+      },
       "status": "FAST_MOVE"
     },
     {
@@ -24426,8 +24571,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 0.0,
+        "max_pct": 2.542,
+        "min_pct": -3.39,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
@@ -49592,116 +49744,6 @@
         "close_pct": -14.332,
         "max_pct": -1.616,
         "min_pct": -17.134,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "A",
-      "market": "KRW-TAO",
-      "price": 230400.0,
-      "score": 91.15,
-      "source_label": "EARLY",
-      "ret_5m": -0.518,
-      "ret_15m": 0.392,
-      "ret_30m": 0.174,
-      "ret_60m": -0.861,
-      "value_ratio_5m": 5.048,
-      "value_accel_15m": 17.017,
-      "value_accel_30m": 2.965,
-      "ts": "2026-12-04T13:35:00+00:00",
-      "ts_kst": "2026-12-04 22:35:00 KST",
-      "rank": 3,
-      "btc": {
-        "ret_15m": 0.769,
-        "ret_60m": 0.339
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": -1.215,
-        "max_pct": 0.521,
-        "min_pct": -1.215,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": -2.995,
-        "max_pct": 0.521,
-        "min_pct": -3.255,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": -3.125,
-        "max_pct": 0.521,
-        "min_pct": -4.818,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -16.58,
-        "max_pct": -2.778,
-        "min_pct": -19.792,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "status": "FAILED_LATE"
-    },
-    {
-      "strategy": "A",
-      "market": "KRW-LA",
-      "price": 47.7,
-      "score": 89.03,
-      "source_label": "EARLY",
-      "ret_5m": -1.242,
-      "ret_15m": 0.421,
-      "ret_30m": 0.0,
-      "ret_60m": 0.633,
-      "value_ratio_5m": 4.592,
-      "value_accel_15m": 3.955,
-      "value_accel_30m": 2.627,
-      "ts": "2026-12-04T13:35:00+00:00",
-      "ts_kst": "2026-12-04 22:35:00 KST",
-      "rank": 4,
-      "btc": {
-        "ret_15m": 0.769,
-        "ret_60m": 0.339
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": -1.258,
-        "max_pct": 0.21,
-        "min_pct": -1.258,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": -4.403,
-        "max_pct": 0.21,
-        "min_pct": -5.031,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": -5.031,
-        "max_pct": 0.21,
-        "min_pct": -6.918,
-        "hit_3": false,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": -25.157,
-        "max_pct": -5.031,
-        "min_pct": -27.883,
         "hit_3": false,
         "hit_5": false,
         "hit_10": false
