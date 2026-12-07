@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-07T06:55:34+00:00",
-    "generated_at_kst": "2026-12-07 15:55:34 KST",
+    "generated_at_utc": "2026-12-07T07:00:52+00:00",
+    "generated_at_kst": "2026-12-07 16:00:52 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -30,10 +30,10 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1044,
+        "episodes": 1043,
         "h6_matured": 998,
-        "fast_move_n": 305,
-        "fast_move_rate_pct": 30.56,
+        "fast_move_n": 306,
+        "fast_move_rate_pct": 30.66,
         "sleeper_evaluated_n": 609,
         "sleeper_hit3_n": 151,
         "sleeper_hit3_pct": 24.79,
@@ -64,13 +64,13 @@
         "h6_matured": 807,
         "fast_move_n": 244,
         "fast_move_rate_pct": 30.24,
-        "sleeper_evaluated_n": 492,
+        "sleeper_evaluated_n": 493,
         "sleeper_hit3_n": 115,
-        "sleeper_hit3_pct": 23.37,
+        "sleeper_hit3_pct": 23.33,
         "sleeper_hit5_n": 88,
-        "sleeper_hit5_pct": 17.89,
+        "sleeper_hit5_pct": 17.85,
         "sleeper_hit10_n": 27,
-        "sleeper_hit10_pct": 5.49
+        "sleeper_hit10_pct": 5.48
       }
     },
     "C": {
@@ -90,10 +90,10 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1034,
+        "episodes": 1032,
         "h6_matured": 990,
-        "fast_move_n": 280,
-        "fast_move_rate_pct": 28.28,
+        "fast_move_n": 281,
+        "fast_move_rate_pct": 28.38,
         "sleeper_evaluated_n": 626,
         "sleeper_hit3_n": 141,
         "sleeper_hit3_pct": 22.52,
@@ -123,13 +123,13 @@
       "h6_matured": 342,
       "fast_move_n": 88,
       "fast_move_rate_pct": 25.73,
-      "sleeper_evaluated_n": 226,
+      "sleeper_evaluated_n": 227,
       "sleeper_hit3_n": 50,
-      "sleeper_hit3_pct": 22.12,
+      "sleeper_hit3_pct": 22.03,
       "sleeper_hit5_n": 32,
-      "sleeper_hit5_pct": 14.16,
+      "sleeper_hit5_pct": 14.1,
       "sleeper_hit10_n": 7,
-      "sleeper_hit10_pct": 3.1
+      "sleeper_hit10_pct": 3.08
     }
   },
   "signals": [
@@ -2357,7 +2357,14 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h3": null,
+      "h3": {
+        "close_pct": -0.687,
+        "max_pct": 1.375,
+        "min_pct": -1.031,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h6": null,
       "h24": null,
       "status": "TRACKING"
@@ -2391,7 +2398,14 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h3": null,
+      "h3": {
+        "close_pct": -0.687,
+        "max_pct": 1.375,
+        "min_pct": -1.031,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h6": null,
       "h24": null,
       "status": "TRACKING"
@@ -4647,9 +4661,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 2.857,
+        "max_pct": 3.265,
+        "min_pct": -1.224,
+        "hit_3": true,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "C",
@@ -4688,9 +4709,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 2.857,
+        "max_pct": 3.265,
+        "min_pct": -1.224,
+        "hit_3": true,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "C",
@@ -4729,9 +4757,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": 2.192,
+        "max_pct": 3.014,
+        "min_pct": -1.644,
+        "hit_3": true,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "FAST_MOVE"
     },
     {
       "strategy": "B",
@@ -25898,8 +25933,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -1.52,
+        "max_pct": 0.217,
+        "min_pct": -1.809,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "B",
@@ -25946,8 +25988,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -1.52,
+        "max_pct": 0.217,
+        "min_pct": -1.809,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "C",
@@ -25994,8 +26043,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": -1.52,
+        "max_pct": 0.217,
+        "min_pct": -1.809,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "FAILED_LATE"
     },
     {
       "strategy": "A",
