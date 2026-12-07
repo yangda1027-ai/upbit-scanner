@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-07T19:40:42+00:00",
-    "generated_at_kst": "2026-12-08 04:40:42 KST",
+    "generated_at_utc": "2026-12-07T19:45:42+00:00",
+    "generated_at_kst": "2026-12-08 04:45:42 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -30,17 +30,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1004,
+        "episodes": 1005,
         "h6_matured": 979,
         "fast_move_n": 323,
         "fast_move_rate_pct": 32.99,
-        "sleeper_evaluated_n": 555,
-        "sleeper_hit3_n": 154,
-        "sleeper_hit3_pct": 27.75,
+        "sleeper_evaluated_n": 556,
+        "sleeper_hit3_n": 155,
+        "sleeper_hit3_pct": 27.88,
         "sleeper_hit5_n": 115,
-        "sleeper_hit5_pct": 20.72,
+        "sleeper_hit5_pct": 20.68,
         "sleeper_hit10_n": 30,
-        "sleeper_hit10_pct": 5.41
+        "sleeper_hit10_pct": 5.4
       }
     },
     "B": {
@@ -61,16 +61,16 @@
       },
       "official_forward": {
         "episodes": 830,
-        "h6_matured": 808,
+        "h6_matured": 810,
         "fast_move_n": 257,
-        "fast_move_rate_pct": 31.81,
-        "sleeper_evaluated_n": 448,
-        "sleeper_hit3_n": 118,
-        "sleeper_hit3_pct": 26.34,
+        "fast_move_rate_pct": 31.73,
+        "sleeper_evaluated_n": 449,
+        "sleeper_hit3_n": 119,
+        "sleeper_hit3_pct": 26.5,
         "sleeper_hit5_n": 90,
-        "sleeper_hit5_pct": 20.09,
+        "sleeper_hit5_pct": 20.04,
         "sleeper_hit10_n": 25,
-        "sleeper_hit10_pct": 5.58
+        "sleeper_hit10_pct": 5.57
       }
     },
     "C": {
@@ -95,8 +95,8 @@
         "fast_move_n": 301,
         "fast_move_rate_pct": 30.62,
         "sleeper_evaluated_n": 557,
-        "sleeper_hit3_n": 134,
-        "sleeper_hit3_pct": 24.06,
+        "sleeper_hit3_n": 135,
+        "sleeper_hit3_pct": 24.24,
         "sleeper_hit5_n": 94,
         "sleeper_hit5_pct": 16.88,
         "sleeper_hit10_n": 24,
@@ -123,16 +123,70 @@
       "h6_matured": 335,
       "fast_move_n": 95,
       "fast_move_rate_pct": 28.36,
-      "sleeper_evaluated_n": 200,
-      "sleeper_hit3_n": 45,
-      "sleeper_hit3_pct": 22.5,
+      "sleeper_evaluated_n": 201,
+      "sleeper_hit3_n": 46,
+      "sleeper_hit3_pct": 22.89,
       "sleeper_hit5_n": 28,
-      "sleeper_hit5_pct": 14.0,
+      "sleeper_hit5_pct": 13.93,
       "sleeper_hit10_n": 4,
-      "sleeper_hit10_pct": 2.0
+      "sleeper_hit10_pct": 1.99
     }
   },
   "signals": [
+    {
+      "strategy": "A",
+      "market": "KRW-DOT",
+      "price": 708.0,
+      "score": 94.56,
+      "source_label": "EARLY",
+      "ret_5m": 0.426,
+      "ret_15m": 0.711,
+      "ret_30m": 0.0,
+      "ret_60m": 1.871,
+      "value_ratio_5m": 109.255,
+      "value_accel_15m": 47.706,
+      "value_accel_30m": 2.48,
+      "ts": "2026-12-07T19:40:00+00:00",
+      "ts_kst": "2026-12-08 04:40:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": 0.14,
+        "ret_60m": -0.314
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
+    {
+      "strategy": "C",
+      "market": "KRW-DOT",
+      "price": 708.0,
+      "score": 94.56,
+      "source_label": "EARLY",
+      "ret_5m": 0.426,
+      "ret_15m": 0.711,
+      "ret_30m": 0.0,
+      "ret_60m": 1.871,
+      "value_ratio_5m": 109.255,
+      "value_accel_15m": 47.706,
+      "value_accel_30m": 2.48,
+      "ts": "2026-12-07T19:40:00+00:00",
+      "ts_kst": "2026-12-08 04:40:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": 0.14,
+        "ret_60m": -0.314
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "A",
       "market": "KRW-DOS",
@@ -694,7 +748,14 @@
         "ret_60m": 1.488
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": -2.416,
+        "max_pct": 0.0,
+        "min_pct": -2.974,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -721,7 +782,14 @@
         "ret_60m": 1.488
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": -2.416,
+        "max_pct": 0.0,
+        "min_pct": -2.974,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -748,7 +816,14 @@
         "ret_60m": 1.488
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": 0.785,
+        "max_pct": 0.889,
+        "min_pct": -1.203,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -775,7 +850,14 @@
         "ret_60m": 1.661
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": -0.546,
+        "max_pct": -0.39,
+        "min_pct": -1.091,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -802,7 +884,14 @@
         "ret_60m": 1.661
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": -0.546,
+        "max_pct": -0.39,
+        "min_pct": -1.091,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -829,7 +918,14 @@
         "ret_60m": 1.661
       },
       "abc_all": true,
-      "h1": null,
+      "h1": {
+        "close_pct": -0.546,
+        "max_pct": -0.39,
+        "min_pct": -1.091,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -856,7 +952,14 @@
         "ret_60m": 1.661
       },
       "abc_all": false,
-      "h1": null,
+      "h1": {
+        "close_pct": 0.303,
+        "max_pct": 0.605,
+        "min_pct": -0.151,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h3": null,
       "h6": null,
       "h24": null,
@@ -2666,9 +2769,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": -1.485,
+        "max_pct": -1.238,
+        "min_pct": -3.465,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "B",
@@ -2707,9 +2817,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": -0.844,
+        "max_pct": 1.879,
+        "min_pct": -3.489,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "C",
@@ -2748,9 +2865,16 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h6": null,
+      "h6": {
+        "close_pct": -0.844,
+        "max_pct": 1.879,
+        "min_pct": -3.489,
+        "hit_3": false,
+        "hit_5": false,
+        "hit_10": false
+      },
       "h24": null,
-      "status": "TRACKING"
+      "status": "SLEEPING"
     },
     {
       "strategy": "A",
@@ -25981,8 +26105,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 1.119,
+        "max_pct": 4.104,
+        "min_pct": -1.493,
+        "hit_3": true,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "PHOENIX_3"
     },
     {
       "strategy": "B",
@@ -26029,8 +26160,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 1.119,
+        "max_pct": 4.104,
+        "min_pct": -1.493,
+        "hit_3": true,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "PHOENIX_3"
     },
     {
       "strategy": "C",
@@ -26077,8 +26215,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 1.119,
+        "max_pct": 4.104,
+        "min_pct": -1.493,
+        "hit_3": true,
+        "hit_5": false,
+        "hit_10": false
+      },
+      "status": "PHOENIX_3"
     },
     {
       "strategy": "C",
@@ -50059,116 +50204,6 @@
         "hit_10": false
       },
       "status": "PHOENIX_5"
-    },
-    {
-      "strategy": "C",
-      "market": "KRW-ENA",
-      "price": 120.0,
-      "score": 81.35,
-      "source_label": "EARLY",
-      "ret_5m": 0.0,
-      "ret_15m": 0.0,
-      "ret_30m": 0.0,
-      "ret_60m": -0.826,
-      "value_ratio_5m": 1.782,
-      "value_accel_15m": 3.383,
-      "value_accel_30m": 2.197,
-      "ts": "2026-12-05T21:15:00+00:00",
-      "ts_kst": "2026-12-06 06:15:00 KST",
-      "rank": 5,
-      "btc": {
-        "ret_15m": -0.12,
-        "ret_60m": -0.187
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": 2.5,
-        "max_pct": 3.333,
-        "min_pct": 0.833,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 3.333,
-        "max_pct": 3.333,
-        "min_pct": 0.0,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": 2.5,
-        "max_pct": 3.333,
-        "min_pct": 0.0,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": 5.833,
-        "max_pct": 9.167,
-        "min_pct": 0.0,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "status": "FAST_MOVE"
-    },
-    {
-      "strategy": "C",
-      "market": "KRW-POD",
-      "price": 390.0,
-      "score": 74.55,
-      "source_label": "EARLY",
-      "ret_5m": 0.0,
-      "ret_15m": -0.763,
-      "ret_30m": -1.015,
-      "ret_60m": 0.0,
-      "value_ratio_5m": 1.272,
-      "value_accel_15m": 3.312,
-      "value_accel_30m": 2.266,
-      "ts": "2026-12-05T21:15:00+00:00",
-      "ts_kst": "2026-12-06 06:15:00 KST",
-      "rank": 8,
-      "btc": {
-        "ret_15m": -0.12,
-        "ret_60m": -0.187
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": 0.769,
-        "max_pct": 3.333,
-        "min_pct": 0.256,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 8.974,
-        "max_pct": 13.077,
-        "min_pct": 0.256,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": true
-      },
-      "h6": {
-        "close_pct": 5.385,
-        "max_pct": 13.077,
-        "min_pct": 0.256,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": true
-      },
-      "h24": {
-        "close_pct": 5.641,
-        "max_pct": 8.974,
-        "min_pct": 2.564,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "status": "FAST_MOVE"
     }
   ]
 }
