@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-07T00:30:45+00:00",
-    "generated_at_kst": "2026-12-07 09:30:45 KST",
+    "generated_at_utc": "2026-12-07T00:35:38+00:00",
+    "generated_at_kst": "2026-12-07 09:35:38 KST",
     "forward_start_utc": "2026-09-10T19:20:15+00:00",
     "forward_start_kst": "2026-09-11 04:20:15 KST",
     "episode_gap_minutes": 60,
@@ -34,13 +34,13 @@
         "h6_matured": 1024,
         "fast_move_n": 303,
         "fast_move_rate_pct": 29.59,
-        "sleeper_evaluated_n": 660,
-        "sleeper_hit3_n": 140,
-        "sleeper_hit3_pct": 21.21,
-        "sleeper_hit5_n": 99,
-        "sleeper_hit5_pct": 15.0,
+        "sleeper_evaluated_n": 662,
+        "sleeper_hit3_n": 142,
+        "sleeper_hit3_pct": 21.45,
+        "sleeper_hit5_n": 101,
+        "sleeper_hit5_pct": 15.26,
         "sleeper_hit10_n": 32,
-        "sleeper_hit10_pct": 4.85
+        "sleeper_hit10_pct": 4.83
       }
     },
     "B": {
@@ -60,17 +60,17 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 890,
+        "episodes": 891,
         "h6_matured": 824,
         "fast_move_n": 245,
         "fast_move_rate_pct": 29.73,
-        "sleeper_evaluated_n": 536,
-        "sleeper_hit3_n": 109,
-        "sleeper_hit3_pct": 20.34,
-        "sleeper_hit5_n": 81,
-        "sleeper_hit5_pct": 15.11,
+        "sleeper_evaluated_n": 537,
+        "sleeper_hit3_n": 110,
+        "sleeper_hit3_pct": 20.48,
+        "sleeper_hit5_n": 82,
+        "sleeper_hit5_pct": 15.27,
         "sleeper_hit10_n": 29,
-        "sleeper_hit10_pct": 5.41
+        "sleeper_hit10_pct": 5.4
       }
     },
     "C": {
@@ -90,7 +90,7 @@
         "sleeper_hit10_pct": null
       },
       "official_forward": {
-        "episodes": 1102,
+        "episodes": 1103,
         "h6_matured": 1024,
         "fast_move_n": 275,
         "fast_move_rate_pct": 26.86,
@@ -133,6 +133,60 @@
     }
   },
   "signals": [
+    {
+      "strategy": "B",
+      "market": "KRW-CFG",
+      "price": 56.9,
+      "score": 84.87,
+      "source_label": "EARLY",
+      "ret_5m": -0.698,
+      "ret_15m": -0.698,
+      "ret_30m": -0.698,
+      "ret_60m": -1.043,
+      "value_ratio_5m": 5.691,
+      "value_accel_15m": 2.179,
+      "value_accel_30m": 13.136,
+      "ts": "2026-12-07T00:30:00+00:00",
+      "ts_kst": "2026-12-07 09:30:00 KST",
+      "rank": 1,
+      "btc": {
+        "ret_15m": -0.113,
+        "ret_60m": 0.381
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
+    {
+      "strategy": "C",
+      "market": "KRW-AVAX",
+      "price": 7760.0,
+      "score": 84.3,
+      "source_label": "EARLY",
+      "ret_5m": -0.321,
+      "ret_15m": -0.193,
+      "ret_30m": -0.064,
+      "ret_60m": 0.129,
+      "value_ratio_5m": 1.975,
+      "value_accel_15m": 3.089,
+      "value_accel_30m": 2.391,
+      "ts": "2026-12-07T00:30:00+00:00",
+      "ts_kst": "2026-12-07 09:30:00 KST",
+      "rank": 2,
+      "btc": {
+        "ret_15m": -0.113,
+        "ret_60m": 0.381
+      },
+      "abc_all": false,
+      "h1": null,
+      "h3": null,
+      "h6": null,
+      "h24": null,
+      "status": "TRACKING"
+    },
     {
       "strategy": "A",
       "market": "KRW-FIL",
@@ -23270,8 +23324,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 5.97,
+        "max_pct": 8.209,
+        "min_pct": -1.119,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "A",
@@ -23318,8 +23379,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 1.699,
+        "max_pct": 5.732,
+        "min_pct": -1.911,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "B",
@@ -23366,8 +23434,15 @@
         "hit_5": false,
         "hit_10": false
       },
-      "h24": null,
-      "status": "SLEEPING"
+      "h24": {
+        "close_pct": 5.97,
+        "max_pct": 8.209,
+        "min_pct": -1.119,
+        "hit_3": true,
+        "hit_5": true,
+        "hit_10": false
+      },
+      "status": "PHOENIX_5"
     },
     {
       "strategy": "B",
@@ -48388,116 +48463,6 @@
         "close_pct": 6.461,
         "max_pct": 6.461,
         "min_pct": -3.933,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "status": "FAST_MOVE"
-    },
-    {
-      "strategy": "B",
-      "market": "KRW-TIA",
-      "price": 318.0,
-      "score": 100,
-      "source_label": "EARLY",
-      "ret_5m": 2.581,
-      "ret_15m": 2.581,
-      "ret_30m": 1.274,
-      "ret_60m": 3.247,
-      "value_ratio_5m": 89.212,
-      "value_accel_15m": 38.422,
-      "value_accel_30m": 7.333,
-      "ts": "2026-12-05T02:45:00+00:00",
-      "ts_kst": "2026-12-05 11:45:00 KST",
-      "rank": 1,
-      "btc": {
-        "ret_15m": -0.488,
-        "ret_60m": -0.624
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": 1.572,
-        "max_pct": 3.145,
-        "min_pct": 0.0,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 3.145,
-        "max_pct": 5.031,
-        "min_pct": 0.0,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": 2.83,
-        "max_pct": 5.031,
-        "min_pct": 0.0,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": 4.403,
-        "max_pct": 5.031,
-        "min_pct": -6.604,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "status": "FAST_MOVE"
-    },
-    {
-      "strategy": "B",
-      "market": "KRW-PLUME",
-      "price": 11.3,
-      "score": 82.57,
-      "source_label": "EARLY",
-      "ret_5m": 0.0,
-      "ret_15m": -1.739,
-      "ret_30m": 0.0,
-      "ret_60m": 0.893,
-      "value_ratio_5m": 1.975,
-      "value_accel_15m": 18.483,
-      "value_accel_30m": 3.925,
-      "ts": "2026-12-05T02:45:00+00:00",
-      "ts_kst": "2026-12-05 11:45:00 KST",
-      "rank": 3,
-      "btc": {
-        "ret_15m": -0.488,
-        "ret_60m": -0.624
-      },
-      "abc_all": false,
-      "h1": {
-        "close_pct": 3.54,
-        "max_pct": 4.425,
-        "min_pct": 0.885,
-        "hit_3": true,
-        "hit_5": false,
-        "hit_10": false
-      },
-      "h3": {
-        "close_pct": 4.425,
-        "max_pct": 7.08,
-        "min_pct": 0.885,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "h6": {
-        "close_pct": 6.195,
-        "max_pct": 7.08,
-        "min_pct": 0.885,
-        "hit_3": true,
-        "hit_5": true,
-        "hit_10": false
-      },
-      "h24": {
-        "close_pct": 2.655,
-        "max_pct": 7.08,
-        "min_pct": -3.54,
         "hit_3": true,
         "hit_5": true,
         "hit_10": false
